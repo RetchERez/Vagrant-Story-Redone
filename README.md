@@ -1,0 +1,74 @@
+# Vagrant Story: Redone
+
+AI-directed by Retch
+
+![Vagrant Story: Redone in action](screenshots/redone.gif)
+
+A rebalance patch for **Vagrant Story** (PS1, USA, SLUS-01040). Fairer damage, less menu time and less grinding, in the same game. Story, ordinary enemies, drops and crafting are unchanged.
+
+## Combat
+
+- Ashley's weapon hits do at least 11-15 damage, up from 1-5; enemies hit as hard as before
+- The right weapon still matters: the wrong one takes about twice as many attacks on a typical boss, by simulation
+- 13 bosses have one weaker body part, for the right weapon
+- Break Arts cost less HP, hit a little harder and need fewer kills to learn
+- RISK falls twice as fast with the weapon drawn
+- Training a weapon against one enemy class no longer lowers its other classes
+
+## Magic and Teleport
+
+- Teleport costs no MP and works anywhere once the room is clear
+- Analyze costs 2 MP and always hits
+- Ordinary enemies show their weak points from the start; bosses still need Analyze
+- Big Warlock spells cost less MP
+- The Manabreaker gem no longer blocks Ashley's own healing and support spells
+
+## Comfort
+
+- 8 weapon slots: hold L2 + R2, then press a face button or the D-pad
+- Cross confirms, Circle cancels, and the camera works on the right stick
+- Puzzle Mode starts Off, so solved cube rooms stay solved
+- The Container opens without the yes/no question
+- The in-game Quick Manual shows the new buttons and explains damage, weak points and RISK
+
+The weapon slots, buttons and camera come from eremtsov's QoL mod v3.1, included in full.
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Title screen](screenshots/title.png) | ![Fighting in the wine cellar](screenshots/wine_cellar.png) |
+| ![Picking a body part](screenshots/targeting.png) | ![Chaining attacks](screenshots/chain.png) |
+| ![Teleport for 0 MP](screenshots/teleport.png) | ![The updated Quick Manual](screenshots/quick_manual.png) |
+| ![An early boss](screenshots/golem.png) | ![A longer chain](screenshots/sanctum.png) |
+| ![Fighting a Lizardman](screenshots/lizardman.png) | ![A pack of wolves](screenshots/wolves.png) |
+| ![In the Catacombs](screenshots/catacombs.png) | ![The Container](screenshots/container.png) |
+
+## Install
+
+1) Download the zip from the [latest release](../../releases/latest)
+2) Apply `Vagrant_Story_Redone_v1.0.bps` to your own Vagrant Story (USA) `.bin` with [Flips](https://github.com/Alcaro/Flips)
+3) Name the result `Vagrant_Story_Redone_v1.0.bin` and keep it next to the `.cue`
+
+| File | SHA-1 |
+|---|---|
+| Original USA `.bin` | `38C63DB6C49A06B91D87CD5A4E31B1EC68FE212C` |
+| Patched `.bin` | `79B8F0FF94EE71C4C9F25DA72A94B16B54993E10` |
+
+Saves from the original game should work, but back up your memory card first. Emulator savestates do not carry over.
+
+## Testing
+
+Tested by script in emulators: every room with enemies, every Break Art, the damage code, Teleport, magic, the ending and New Game+. It has not yet been played from start to end by hand, and it has not been tried on a real PS1. If a loading screen ever gets stuck, please open an issue and say which room you were in.
+
+## Credits
+
+- [eremtsov](https://github.com/eremtsov/rood-reverse): Vagrant Story QoL mod v3.1, included in full (CC0)
+- [the_E_y_Es](https://vszenith.wordpress.com): Vagrant Story: Zenith, the inspiration for free Teleport, Analyze always hitting, fewer kills for Break Arts and the Manabreaker fix; no Zenith files are used
+- [ChaoticBrave](https://github.com/ChaoticBrave/VagrantStoryRandomizer): Vagrant Story Randomizer, whose open source documents those fixes
+- [ser-pounce and rood-reverse contributors](https://github.com/ser-pounce/rood-reverse): the Vagrant Story decompilation, used for research (CC0)
+- Valendian, collinsmichael and JTilton: file format research and the GodHands editor
+- Data Crystal contributors: RAM map and data notes
+- Square: Vagrant Story
+
+An unofficial fan patch, not affiliated with Square Enix. No game data, disc image or BIOS is included; you need your own copy of the game.
