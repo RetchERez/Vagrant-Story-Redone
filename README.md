@@ -4,7 +4,19 @@ AI-directed by Retch
 
 ![Vagrant Story: Redone in action](screenshots/redone.gif)
 
-A rebalance patch for **Vagrant Story** (PS1, USA, SLUS-01040). Fairer damage, less menu time and less grinding, in the same game. Story, ordinary enemies, drops and crafting are unchanged.
+A rebalance patch for **Vagrant Story** (PS1, USA, SLUS-01040). Fairer damage, less menu time and less grinding, in the same game. Story and ordinary enemies are unchanged.
+
+## New in v1.1
+
+- Beat the same foe in the same room again and its worn gear drops more often, up to 5x the normal chance on the 9th kill
+- Every foe is counted on its own; other kills in between do not reset it
+- The rarest gear drops are up from about 1-2% to 3.1%
+- Combining Damascus with a lesser metal keeps the Damascus, for blades of the same type, armor for the same body part and shields
+- All other recipes are unchanged
+
+The kill count is not stored in your save. Saves from v1.0 should work; patch the original disc, not a v1.0 disc.
+
+![The drop bonus in the Quick Manual](screenshots/repeat_drops.png)
 
 ## Combat
 
@@ -47,24 +59,24 @@ The weapon slots, buttons and camera come from eremtsov's QoL mod v3.1, included
 ## Install
 
 1) Download the zip from the [latest release](../../releases/latest)
-2) Apply `Vagrant_Story_Redone_v1.0.bps` to your own Vagrant Story (USA) `.bin` with [Flips](https://github.com/Alcaro/Flips)
-3) Name the result `Vagrant_Story_Redone_v1.0.bin` and keep it next to the `.cue`
+2) Apply `Vagrant_Story_Redone_v1.1.bps` to your own Vagrant Story (USA) `.bin` with [Flips](https://github.com/Alcaro/Flips)
+3) Name the result `Vagrant_Story_Redone_v1.1.bin` and keep it next to the `.cue`
 
 | File | SHA-1 |
 |---|---|
 | Original USA `.bin` | `38C63DB6C49A06B91D87CD5A4E31B1EC68FE212C` |
-| Patched `.bin` | `79B8F0FF94EE71C4C9F25DA72A94B16B54993E10` |
+| Patched `.bin` | `D8E37A86D8EB4B42B6A92A98C54C229AC0768788` |
 
 Saves from the original game should work, but back up your memory card first. Emulator savestates do not carry over.
 
 ## Testing
 
-Tested by script in emulators: every room with enemies, every Break Art, the damage code, Teleport, magic, the ending and New Game+. It has not yet been played from start to end by hand, and it has not been tried on a real PS1. If a loading screen ever gets stuck, please open an issue and say which room you were in.
+Tested by script in emulators: every room with enemies, every Break Art, the damage code, Teleport, magic, repeat-kill drops, crafting, the ending and New Game+. It has not yet been played from start to end by hand, and it has not been tried on a real PS1. If a loading screen ever gets stuck, please open an issue and say which room you were in.
 
 ## Credits
 
 - [eremtsov](https://github.com/eremtsov/rood-reverse): Vagrant Story QoL mod v3.1, included in full (CC0)
-- [the_E_y_Es](https://vszenith.wordpress.com): Vagrant Story: Zenith, the inspiration for free Teleport, Analyze always hitting, fewer kills for Break Arts and the Manabreaker fix; no Zenith files are used
+- [the_E_y_Es](https://vszenith.wordpress.com): Vagrant Story: Zenith, the inspiration for free Teleport, Analyze always hitting, fewer kills for Break Arts, the Manabreaker fix and better drops from repeat kills; no Zenith files are used
 - [ChaoticBrave](https://github.com/ChaoticBrave/VagrantStoryRandomizer): Vagrant Story Randomizer, whose open source documents those fixes
 - [ser-pounce and rood-reverse contributors](https://github.com/ser-pounce/rood-reverse): the Vagrant Story decompilation, used for research (CC0)
 - Valendian, collinsmichael and JTilton: file format research and the GodHands editor
