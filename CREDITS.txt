@@ -1,4 +1,4 @@
-Vagrant Story: Redone v1.1 - Credits
+Vagrant Story: Redone v1.2 - Credits
 - eremtsov: Vagrant Story QoL mod v3.1 (weapon slots, Cross confirm / Circle cancel, mirrored field buttons, camera and first-person controls, map panning); included in full; CC0; https://github.com/eremtsov/rood-reverse
 - the_E_y_Es: Vagrant Story: Zenith, the inspiration for free Teleport, Analyze always hitting, fewer kills for Break Arts, the Manabreaker gem fix and better drops from repeat kills; written again for this patch, no Zenith files used; https://vszenith.wordpress.com
 - ChaoticBrave: Vagrant Story Randomizer, whose open source documents those Zenith fixes; https://github.com/ChaoticBrave/VagrantStoryRandomizer

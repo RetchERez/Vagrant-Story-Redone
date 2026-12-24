@@ -4,9 +4,19 @@ AI-directed by Retch
 
 ![Vagrant Story: Redone in action](screenshots/redone.gif)
 
-A rebalance patch for **Vagrant Story** (PS1, USA, SLUS-01040). Fairer damage, less menu time and less grinding, in the same game. Story and ordinary enemies are unchanged.
+A rebalance patch for **Vagrant Story** (PS1, USA, SLUS-01040). Fairer damage, less menu time and less grinding, in the same game. The story is unchanged, and so are enemies, apart from the MP of some spellcasters.
 
-## New in v1.1
+## New in v1.2: easier early magic
+
+- Solid Shock, Lightning Bolt, Fireball, Vulcan Lance and Aqua Blast cost 15 MP (was 25)
+- Spirit Surge and Dark Chant cost 18 MP (was 28)
+- Grimoires for the basic attack spells drop four times as often from Ghosts, Zombie Mages, Dark Eyes and Wraiths: 12.5% (was 3.1%)
+- Enemies that share these spells have less MP, so most still get the same number of casts; the Liches and a few late casters can get a few more
+- Spell damage is unchanged
+
+![The basic attack spells now cost 15 MP](screenshots/early_magic.png)
+
+## Added in v1.1
 
 - Beat the same foe in the same room again and its worn gear drops more often, up to 5x the normal chance on the 9th kill
 - Every foe is counted on its own; other kills in between do not reset it
@@ -14,7 +24,7 @@ A rebalance patch for **Vagrant Story** (PS1, USA, SLUS-01040). Fairer damage, l
 - Combining Damascus with a lesser metal keeps the Damascus, for blades of the same type, armor for the same body part and shields
 - All other recipes are unchanged
 
-The kill count is not stored in your save. Saves from v1.0 should work; patch the original disc, not a v1.0 disc.
+The kill count is not stored in your save. Saves from v1.0 and v1.1 should work; patch the original disc, not an older version of this hack.
 
 ![The drop bonus in the Quick Manual](screenshots/repeat_drops.png)
 
@@ -59,13 +69,13 @@ The weapon slots, buttons and camera come from eremtsov's QoL mod v3.1, included
 ## Install
 
 1) Download the zip from the [latest release](../../releases/latest)
-2) Apply `Vagrant_Story_Redone_v1.1.bps` to your own Vagrant Story (USA) `.bin` with [Flips](https://github.com/Alcaro/Flips)
-3) Name the result `Vagrant_Story_Redone_v1.1.bin` and keep it next to the `.cue`
+2) Apply `Vagrant_Story_Redone_v1.2.bps` to your own Vagrant Story (USA) `.bin` with [Flips](https://github.com/Alcaro/Flips)
+3) Name the result `Vagrant_Story_Redone_v1.2.bin` and keep it next to the `.cue`
 
 | File | SHA-1 |
 |---|---|
 | Original USA `.bin` | `38C63DB6C49A06B91D87CD5A4E31B1EC68FE212C` |
-| Patched `.bin` | `D8E37A86D8EB4B42B6A92A98C54C229AC0768788` |
+| Patched `.bin` | `07F68D10E1A790B2752117CEDFFB20D598EB06FB` |
 
 Saves from the original game should work, but back up your memory card first. Emulator savestates do not carry over.
 
