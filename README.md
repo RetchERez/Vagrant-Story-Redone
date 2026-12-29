@@ -94,3 +94,7 @@ Tested by script in emulators: every room with enemies, every Break Art, the dam
 - Square: Vagrant Story
 
 An unofficial fan patch, not affiliated with Square Enix. No game data, disc image or BIOS is included; you need your own copy of the game.
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
