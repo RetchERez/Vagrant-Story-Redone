@@ -6,7 +6,15 @@ AI-directed by Retch
 
 A rebalance patch for **Vagrant Story** (PS1, USA, SLUS-01040). Fairer damage, less menu time and less grinding, in the same game. The story is unchanged, and so are enemies, apart from the MP of some spellcasters.
 
-## New in v1.2: easier early magic
+## New in v1.3: weapon training
+
+- Training a weapon against one enemy class can lower the next two classes again, but at half the original speed
+- Training never pushes a class below 0, so a weapon no longer turns bad against other foes
+- v1.0 to v1.2 removed this loss completely, which made one weapon for everything almost twice as fast to build
+- Armor and shields follow the same rule
+- The training already on your weapons is kept; saves from v1.2 load in v1.3
+
+## Added in v1.2: easier early magic
 
 - Solid Shock, Lightning Bolt, Fireball, Vulcan Lance and Aqua Blast cost 15 MP (was 25)
 - Spirit Surge and Dark Chant cost 18 MP (was 28)
@@ -24,7 +32,7 @@ A rebalance patch for **Vagrant Story** (PS1, USA, SLUS-01040). Fairer damage, l
 - Combining Damascus with a lesser metal keeps the Damascus, for blades of the same type, armor for the same body part and shields
 - All other recipes are unchanged
 
-The kill count is not stored in your save. Saves from v1.0 and v1.1 should work; patch the original disc, not an older version of this hack.
+The kill count is not stored in your save. Saves from older versions should work; patch the original disc, not an older version of this hack.
 
 ![The drop bonus in the Quick Manual](screenshots/repeat_drops.png)
 
@@ -35,7 +43,7 @@ The kill count is not stored in your save. Saves from v1.0 and v1.1 should work;
 - 13 bosses have one weaker body part, for the right weapon
 - Break Arts cost less HP, hit a little harder and need fewer kills to learn
 - RISK falls twice as fast with the weapon drawn
-- Training a weapon against one enemy class no longer lowers its other classes
+- Training a weapon against one enemy class lowers other classes at half speed and never below 0
 
 ## Magic and Teleport
 
@@ -49,6 +57,7 @@ The kill count is not stored in your save. Saves from v1.0 and v1.1 should work;
 
 - 8 weapon slots: hold L2 + R2, then press a face button or the D-pad
 - Cross confirms, Circle cancels, and the camera works on the right stick
+- Move Ashley with the left stick or the D-pad, as in the original
 - Puzzle Mode starts Off, so solved cube rooms stay solved
 - The Container opens without the yes/no question
 - The in-game Quick Manual shows the new buttons and explains damage, weak points and RISK
@@ -69,13 +78,13 @@ The weapon slots, buttons and camera come from eremtsov's QoL mod v3.1, included
 ## Install
 
 1) Download the zip from the [latest release](../../releases/latest)
-2) Apply `Vagrant_Story_Redone_v1.2.bps` to your own Vagrant Story (USA) `.bin` with [Flips](https://github.com/Alcaro/Flips)
-3) Name the result `Vagrant_Story_Redone_v1.2.bin` and keep it next to the `.cue`
+2) Apply `Vagrant_Story_Redone_v1.3.bps` to your own Vagrant Story (USA) `.bin` with [Flips](https://github.com/Alcaro/Flips)
+3) Name the result `Vagrant_Story_Redone_v1.3.bin` and keep it next to the `.cue`
 
 | File | SHA-1 |
 |---|---|
 | Original USA `.bin` | `38C63DB6C49A06B91D87CD5A4E31B1EC68FE212C` |
-| Patched `.bin` | `07F68D10E1A790B2752117CEDFFB20D598EB06FB` |
+| Patched `.bin` | `EE9996C0419BC5A2B965BC8DBB40ADA53210F966` |
 
 Saves from the original game should work, but back up your memory card first. Emulator savestates do not carry over.
 
